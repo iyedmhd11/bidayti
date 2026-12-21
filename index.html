@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2c1b39"><meta name="color-scheme" content="light dark"><title>BIDAYTI — بدايتي</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+@property --p{syntax:"<percentage>";inherits:false;initial-value:0%}
+:root{--bg:#f6f3f8;--sf:#fff;--ink:#251c2d;--mu:#8a7f92;--ln:#eee8f1;--pr:#6c3e83;--btn:#6c3e83;--soft:#f1e9f5;--pk:#e58dbb;--mint:#3c9a78;--red:#c65c70;--redbg:#fff0f2;--sh:0 12px 34px #2813330d}
+@media(prefers-color-scheme:dark){:root{--bg:#161020;--sf:#221830;--ink:#f0e9f4;--mu:#a597ad;--ln:#352942;--pr:#cfa3df;--soft:#33243f;--mint:#5fc79f;--red:#ef8a9d;--redbg:#3a2029;--sh:0 12px 34px #0006}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tajawal,system-ui,sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:0}
+.i{width:1.2em;height:1.2em;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.22em;flex:none}
+.app{max-width:1060px;margin:auto;padding:16px 14px 104px}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.brand{display:flex;align-items:center;gap:11px}.logo{height:44px;width:44px;border-radius:15px;background:linear-gradient(145deg,#55316b,#bd78a9);display:grid;place-items:center;color:#fff;box-shadow:0 8px 20px #6c3e8340}.logo .i{width:24px;height:24px}.brand h1{font-size:19px;margin:0}.brand small{color:var(--mu);font-size:11px}.today{font-size:12px;color:var(--pr);background:var(--sf);padding:9px 12px;border-radius:12px;border:1px solid var(--ln)}
+.hero{position:relative;overflow:hidden;border-radius:26px;padding:22px;background:linear-gradient(115deg,#2c1b39,#563368 60%,#8c527e);color:#fff;box-shadow:0 16px 35px #41245133}
+.hero .st{position:absolute;color:#fff;opacity:.09;animation:float 9s ease-in-out infinite}.hero .st.a{left:-18px;top:-30px;width:150px;height:150px}.hero .st.b{left:46%;bottom:-20px;width:70px;height:70px;animation-delay:-4s}
+.hero h2{font-size:26px;margin:4px 0 6px;position:relative}.hero p{font-size:13px;color:#e7dce9;margin:0;line-height:1.9;max-width:540px;position:relative}
+.herofoot{display:flex;align-items:center;gap:14px;margin-top:18px;position:relative}
+.ring{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;position:relative;background:conic-gradient(#f0a8ce var(--p),#ffffff30 0);flex:none;transition:--p .9s cubic-bezier(.3,.8,.3,1)}.ring:before{content:"";position:absolute;inset:6px;background:#503060;border-radius:50%}.ring b{z-index:1;font-size:14px}.herofoot span{font-size:12.5px;color:#f1e7f4;line-height:1.8}
+.dua{margin:14px 0;border-radius:22px;padding:20px 18px 16px;background:var(--sf);border:1px solid var(--ln);box-shadow:var(--sh);position:relative;overflow:hidden}
+.dua:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,#8e5ca2,#e58dbb)}
+.dlab{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--pr);font-weight:700}.ar{font-family:Amiri,"Traditional Arabic",serif;line-height:2.15;text-align:center}.dua .ar{font-size:24px;margin:12px 0 6px}.dfoot{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--mu)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.stat{background:var(--sf);border:1px solid var(--ln);border-radius:17px;padding:13px;box-shadow:var(--sh)}.stathead{display:flex;align-items:center;justify-content:space-between;color:var(--mu);font-size:11px}.staticon{width:30px;height:30px;border-radius:10px;background:var(--soft);display:grid;place-items:center;color:var(--pr)}.stat strong{display:block;font-size:24px;margin-top:6px}.stat small{color:var(--mu);font-size:10px}.stat.flame .staticon{color:#e07a3f}
+.content{display:grid;grid-template-columns:1.25fr .75fr;gap:14px}.panel{background:var(--sf);border:1px solid var(--ln);border-radius:20px;padding:17px;box-shadow:var(--sh);margin-bottom:14px}.panelhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:13px}.panelhead h3{font-size:15px;margin:0;display:flex;align-items:center;gap:7px}.panelhead h3 .i{color:var(--pr)}.muted{font-size:11px;color:var(--mu)}
+.btn{background:var(--btn);color:#fff;padding:10px 14px;border-radius:12px;font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:transform .15s,filter .2s}.btn:hover{filter:brightness(1.1)}.btn:active{transform:scale(.95)}.btn.soft{background:var(--soft);color:var(--pr)}.btn.line{background:transparent;border:1px solid var(--ln);color:var(--pr)}.btn.red{background:var(--redbg);color:var(--red)}
+.tasks{display:grid;gap:8px}.task{display:flex;align-items:center;gap:10px;padding:11px;border:1px solid var(--ln);border-radius:14px;transition:background .3s,border-color .3s}.task.done{background:color-mix(in srgb,var(--mint) 11%,var(--sf));border-color:color-mix(in srgb,var(--mint) 35%,var(--ln))}
+.check{width:26px;height:26px;border:1.8px solid var(--mu);border-radius:9px;background:transparent;color:#fff;display:grid;place-items:center;flex:none;transition:.2s}.check .i{width:15px;height:15px;stroke-width:3;transform:scale(0)}.task.done .check{background:var(--mint);border-color:var(--mint);animation:pop .4s}.task.done .check .i{transform:scale(1)}
+.tt{flex:1;min-width:0}.tt b{font-size:13.5px;display:block}.tt small{font-size:10.5px;color:var(--mu);display:flex;align-items:center;gap:4px}.task.done b{text-decoration:line-through;opacity:.6}.acts{display:flex}.ib{width:32px;height:32px;border-radius:10px;background:transparent;color:var(--mu);display:grid;place-items:center}.ib:hover{background:var(--soft);color:var(--pr)}
+.pr{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--ln);border-radius:13px}.pr.past{opacity:.5}.pr.next{border-color:var(--pk);background:var(--soft);animation:glow 2.4s ease-in-out infinite}.pn{flex:1;font-weight:700;font-size:13.5px;display:flex;align-items:center;gap:8px}.pn .i{color:var(--pr)}.pt{font-weight:800;color:var(--pr);font-size:15px;direction:ltr}.pr small{font-size:10px;color:var(--mint);min-width:52px;text-align:left}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.day{background:var(--bg);border:1px solid var(--ln);border-radius:11px;text-align:center;padding:8px 1px;color:var(--mu);font-size:10px}.day b{display:block;color:var(--ink);font-size:14px;margin:4px 0}.day.today{background:var(--soft);border-color:var(--pk);color:var(--pr)}.day em{font-style:normal;color:var(--mint);font-weight:700}
+.focus{background:var(--soft);border-radius:16px;padding:14px;text-align:center}.timer{font-size:40px;font-weight:800;color:var(--pr);margin:6px;direction:ltr;font-variant-numeric:tabular-nums}.rowbtn{display:flex;justify-content:center;gap:7px;flex-wrap:wrap}
+.field{display:grid;gap:5px;margin:10px 0;text-align:right}.field label{font-size:11px;color:var(--mu)}.field input,.field select{width:100%;border:1px solid var(--ln);border-radius:11px;padding:10px;background:var(--sf);color:var(--ink);outline:none}.field input:focus,.field select:focus{border-color:var(--pk)}
+.quote{background:var(--soft);border-radius:14px;padding:13px;color:var(--ink);font-size:12.5px;line-height:1.9}
+.dh{border:1px solid var(--ln);border-radius:18px;padding:16px;margin-bottom:11px;cursor:pointer;user-select:none;transition:transform .12s,background .3s,border-color .3s;background:var(--sf)}.dh:active{transform:scale(.985)}.dh.ok{background:color-mix(in srgb,var(--mint) 11%,var(--sf));border-color:var(--mint)}.dh .ar{font-size:21px}.dhf{display:flex;align-items:center;gap:12px;margin-top:8px}.dhf span{font-size:13px;font-weight:800;color:var(--pr);min-width:56px;direction:ltr;text-align:right}.bar{flex:1;height:7px;background:var(--ln);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#8e5ca2,#e58dbb);border-radius:9px;transition:width .3s}.dh.ok .bar i{background:var(--mint)}.dh .okic{color:var(--mint);display:none}.dh.ok .okic{display:inline-block;animation:pop .4s}.bump{animation:pop .25s}
+.bottomnav{position:fixed;bottom:0;left:0;right:0;z-index:8;background:color-mix(in srgb,var(--sf) 92%,transparent);backdrop-filter:blur(16px);border-top:1px solid var(--ln);display:flex;justify-content:center;padding:8px 8px calc(8px + env(safe-area-inset-bottom))}.navinner{width:min(560px,100%);display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.navbtn{background:transparent;color:var(--mu);border-radius:13px;padding:7px 4px;display:grid;justify-items:center;gap:3px;font-size:10.5px;transition:.2s}.navbtn .i{width:21px;height:21px}.navbtn.active{background:var(--soft);color:var(--pr);font-weight:700}.navbtn.active .i{animation:pop .35s}
+.page{display:none}.page.active{display:block;animation:fade .25s ease}
+.modalbg{position:fixed;inset:0;background:#20132b99;display:none;align-items:center;justify-content:center;padding:16px;z-index:20}.modalbg.show{display:flex}.modal{background:var(--sf);border-radius:22px;padding:19px;width:min(430px,100%);max-height:90vh;overflow:auto;animation:pop .28s}.modal h3{margin:0 0 12px;font-size:17px}.modalfoot{display:flex;gap:8px;margin-top:15px}.modalfoot button{flex:1}
+.notice{font-size:10.5px;line-height:1.8;color:var(--mu);margin-top:10px}.empty{text-align:center;padding:20px;color:var(--mu);font-size:12.5px;line-height:1.8}
+.toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,15px);opacity:0;background:#2c2034;color:#fff;padding:10px 16px;border-radius:12px;font-size:12.5px;transition:.25s;z-index:40;pointer-events:none;max-width:90vw}.toast.show{opacity:1;transform:translate(-50%,0)}
+.alarm{display:none;position:fixed;top:12px;left:12px;right:12px;z-index:30;background:var(--redbg);border:1px solid var(--red);color:var(--red);padding:12px;border-radius:15px;align-items:center;justify-content:space-between;gap:8px;box-shadow:var(--sh);font-weight:700}.alarm.show{display:flex}.alarm .i{animation:ring .7s infinite}
+.cf{position:fixed;width:9px;height:9px;border-radius:3px;z-index:50;pointer-events:none;animation:burst 1.3s ease-out forwards}
+.chip{padding:7px 11px;border:1px solid var(--ln);border-radius:20px;font-size:12px;cursor:pointer;color:var(--mu)}.chip input{display:none}.chip:has(input:checked){background:var(--btn);border-color:var(--btn);color:#fff}.task.off{opacity:.55}
+@keyframes pop{0%{transform:scale(.9)}60%{transform:scale(1.1)}100%{transform:scale(1)}}@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}@keyframes float{50%{transform:translateY(12px) rotate(12deg)}}@keyframes glow{50%{box-shadow:0 0 0 4px #e58dbb30}}@keyframes ring{0%,100%{transform:rotate(0)}25%{transform:rotate(18deg)}75%{transform:rotate(-18deg)}}@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(540deg);opacity:0}}
+@media(max-width:760px){.content{grid-template-columns:1fr}.hero h2{font-size:23px}.dua .ar{font-size:22px}.stats{gap:7px}.stat{padding:11px}.stat strong{font-size:20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8z"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.5-8 11-8 11z"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="edit" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+<symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="flame" viewBox="0 0 24 24"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="mosque" viewBox="0 0 24 24"><path d="M5 21v-8a7 7 0 0 1 14 0v8M3 21h18M12 3v3M9 21v-4a3 3 0 0 1 6 0v4"/></symbol>
+<symbol id="refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21a2 2 0 0 0 4 0"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M7 4h3v16H7zM14 4h3v16h-3z"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+</svg>
+
+<div class="app">
+<header class="top"><div class="brand"><div class="logo"><svg class="i"><use href="#star"/></svg></div><div><h1>بدايتي</h1><small>نظّمي وقتك، واصنعي عاداتك</small></div></div><div class="today" id="today"></div></header>
+
+<section class="page active" id="page-home">
+ <div class="hero"><svg class="i st a"><use href="#star"/></svg><svg class="i st b"><use href="#moon"/></svg>
+  <h2 id="greeting"></h2><p>ركّزي على خطوة واحدة في كل مرة. يوم متوازن أفضل من خطة مثالية لا تُنفّذ.</p>
+  <div class="herofoot"><div class="ring" id="ring"><b id="pct">0%</b></div><span id="progressText"></span></div></div>
+ <div class="dua"><div class="dlab"><svg class="i"><use href="#moon"/></svg> دعاء اليوم</div><p class="ar" id="duaText"></p><div class="dfoot"><span id="duaSrc"></span><button class="btn soft" id="copyDua"><svg class="i"><use href="#copy"/></svg> نسخ</button></div></div>
+ <div class="stats">
+  <div class="stat"><div class="stathead"><span>المكتمل</span><span class="staticon"><svg class="i"><use href="#check"/></svg></span></div><strong id="doneNum">0</strong><small>مهمة منجزة اليوم</small></div>
+  <div class="stat"><div class="stathead"><span>المتبقي</span><span class="staticon"><svg class="i"><use href="#clock"/></svg></span></div><strong id="leftNum">0</strong><small>خطواتك القادمة</small></div>
+  <div class="stat flame"><div class="stathead"><span>الاستمرارية</span><span class="staticon"><svg class="i"><use href="#flame"/></svg></span></div><strong id="streakNum">0</strong><small>أيام متتالية</small></div>
+ </div>
+ <div class="content"><main>
+  <section class="panel"><div class="panelhead"><div><h3><svg class="i"><use href="#clock"/></svg> جدول اليوم</h3><div class="muted">اضغطي على المربع عند الإنجاز</div></div><button class="btn" id="addTask"><svg class="i"><use href="#plus"/></svg> مهمة</button></div><div class="tasks" id="tasks"></div></section>
+  <section class="panel"><div class="panelhead"><div><h3><svg class="i"><use href="#mosque"/></svg> مواقيت الصلاة</h3><div class="muted" id="prayerDate"></div></div><button class="btn line" id="refreshPrayer"><svg class="i"><use href="#refresh"/></svg> تحديث</button></div><div id="nextP" class="quote" style="margin-bottom:10px;display:none"></div><div id="prayerTimes" class="tasks"></div></section>
+  <section class="panel"><div class="panelhead"><h3><svg class="i"><use href="#star"/></svg> هذا الأسبوع</h3><span class="muted">إنجازاتك اليومية</span></div><div class="week" id="week"></div></section>
+ </main><aside>
+  <section class="panel"><div class="panelhead"><h3><svg class="i"><use href="#clock"/></svg> جلسة تركيز</h3></div><div class="focus"><div class="timer" id="timer">25:00</div><div class="field"><label>مدة الجلسة</label><select id="minutes"><option value="15">15 دقيقة</option><option value="25" selected>25 دقيقة</option><option value="40">40 دقيقة</option><option value="50">50 دقيقة</option></select></div><div class="rowbtn"><button class="btn" id="start"><svg class="i"><use href="#play"/></svg> ابدئي</button><button class="btn soft" id="pause"><svg class="i"><use href="#pause"/></svg> إيقاف</button><button class="btn line" id="reset"><svg class="i"><use href="#refresh"/></svg></button></div></div></section>
+  <section class="panel"><div class="panelhead"><h3><svg class="i"><use href="#heart"/></svg> تذكير لطيف</h3></div><div class="quote" id="quote"></div></section>
+ </aside></div>
+</section>
+
+<section class="page" id="page-adhkar">
+ <section class="panel"><div class="panelhead"><div><h3><svg class="i"><use href="#book"/></svg> أذكار اليوم</h3><div class="muted">تتجدد كل يوم · اضغطي على الذكر للعدّ</div></div><span class="btn soft" id="adhkarSum">0/4</span></div><div id="adhkar"></div><div class="notice">للأذكار المقيّدة بالصباح والمساء راجعي كتابًا موثوقًا مثل «حصن المسلم».</div></section>
+ <section class="panel"><div class="panelhead"><div><h3><svg class="i"><use href="#book"/></svg> وِرد القرآن</h3><div class="muted">صفحات اليوم</div></div><select id="qGoal" style="border:1px solid var(--ln);border-radius:10px;padding:7px;background:var(--sf);color:var(--ink)"><option value="1">1</option><option value="2">2</option><option value="5">5</option><option value="10">10</option><option value="20">20 (جزء)</option></select></div><div class="dhf" style="margin:0 0 12px"><span id="qNum"></span><div class="bar"><i id="qBar"></i></div></div><div style="display:flex;gap:8px"><button class="btn" id="qPlus" style="flex:1"><svg class="i"><use href="#plus"/></svg> قرأتُ صفحة</button><button class="btn line" id="qMinus">تراجع</button></div></section>
+ <section class="panel"><div class="dlab"><svg class="i"><use href="#moon"/></svg> دعاء اليوم</div><p class="ar" id="duaText2" style="font-size:23px"></p><div class="muted" id="duaSrc2" style="text-align:center"></div></section>
+</section>
+
+<section class="page" id="page-tools">
+ <section class="panel"><div class="panelhead"><h3><svg class="i"><use href="#bell"/></svg> التذكيرات والجرس</h3></div><label style="display:flex;align-items:center;gap:9px;font-size:13px;margin:10px 0"><input type="checkbox" id="prayerBell" checked> جرس عند دخول وقت الصلاة</label><label style="display:flex;align-items:center;gap:9px;font-size:13px;margin:10px 0"><input type="checkbox" id="taskBell" checked> جرس لمواعيد المهام</label><label style="display:flex;align-items:center;gap:9px;font-size:13px;margin:10px 0"><input type="checkbox" id="adhBell" checked> تذكير بأذكار الصباح والمساء</label><button class="btn soft" id="notifications" style="width:100%">تفعيل إشعارات المتصفح</button><p class="notice">الجرس يعمل ما دامت الصفحة مفتوحة. الإشعارات تعتمد على إذن المتصفح ولا نضمن وصولها بعد إغلاق التطبيق.</p></section>
+ <section class="panel"><div class="panelhead"><h3><svg class="i"><use href="#mosque"/></svg> مدينة المواقيت</h3></div><div class="field"><select id="citySel"></select></div></section>
+ <section class="panel"><div class="panelhead"><h3><svg class="i"><use href="#down"/></svg> بياناتك</h3></div><p class="muted">تُحفظ المهام والعادات على هذا الجهاز فقط.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn line" id="export"><svg class="i"><use href="#down"/></svg> نسخة احتياطية</button><button class="btn line" id="import"><svg class="i"><use href="#refresh"/></svg> استرجاع نسخة</button><input type="file" id="file" accept=".json,application/json" hidden><button class="btn red" id="clear"><svg class="i"><use href="#trash"/></svg> مسح كل البيانات</button></div></section>
+ <section class="panel"><div class="panelhead"><h3><svg class="i"><use href="#star"/></svg> حول التطبيق</h3></div><div class="muted" style="line-height:1.9">بدايتي منظّم شخصي بسيط يساعد على بناء روتين واقعي ومتوازن. لا يقفل تطبيقات الهاتف الأخرى ولا يمنع الاتصالات الطارئة.</div></section>
+</section>
+</div>
+
+<nav class="bottomnav"><div class="navinner">
+ <button class="navbtn active" data-page="home"><svg class="i"><use href="#home"/></svg><span>الرئيسية</span></button>
+ <button class="navbtn" data-page="adhkar"><svg class="i"><use href="#book"/></svg><span>الأذكار</span></button>
+ <button class="navbtn" data-page="tools"><svg class="i"><use href="#gear"/></svg><span>المزيد</span></button>
+</div></nav>
+
+<div class="alarm" id="alarm"><span style="display:flex;align-items:center;gap:8px"><svg class="i"><use href="#bell"/></svg><span id="alarmText"></span></span><button class="btn soft" id="stopAlarm">إيقاف الجرس</button></div>
+<div class="modalbg" id="taskModal"><div class="modal"><h3 id="taskModalTitle">مهمة جديدة</h3><div class="field"><label>اسم المهمة</label><input id="taskName" maxlength="65" placeholder="مثلاً: مراجعة الدرس"></div><div class="field"><label>الوقت</label><input id="taskTime" type="time"></div><div class="field"><label>التصنيف</label><select id="taskCat"><option>عبادة</option><option>دراسة</option><option>راحة</option><option>صحة</option><option>تنظيم</option><option>أخرى</option></select></div><div class="field"><label>الأيام (بلا اختيار = كل يوم)</label><div id="taskDays" style="display:flex;gap:6px;flex-wrap:wrap"></div></div><label style="display:flex;align-items:center;gap:8px;font-size:12px"><input id="taskRemind" type="checkbox" checked> تذكير عند الموعد</label><div class="modalfoot"><button class="btn" id="saveTask">حفظ</button><button class="btn line" id="cancelTask">إلغاء</button></div></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=id=>document.getElementById(id),dayKey=()=>new Date().toLocaleDateString('en-CA'),pad=n=>String(n).padStart(2,"0");
+const uid=()=>Math.random().toString(36).slice(2)+Date.now().toString(36);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const ic=n=>'<svg class="i"><use href="#'+n+'"/></svg>';
+const dn=()=>{const n=new Date();return Math.floor(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())/864e5)};
+
+/* ---------- الأدعية والأذكار (تتبدل يوميًا) ---------- */
+const DUAS=[
+["رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ","البقرة 201"],
+["رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي","طه 25-26"],
+["رَبِّ زِدْنِي عِلْمًا","طه 114"],
+["اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى","رواه مسلم"],
+["يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ","رواه الترمذي"],
+["اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ","رواه أبو داود"],
+["رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً إِنَّكَ أَنْتَ الْوَهَّابُ","آل عمران 8"],
+["حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ","التوبة 129"],
+["لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ","الأنبياء 87"],
+["اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ","رواه البخاري"],
+["رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَى وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ","النمل 19"],
+["رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا","الفرقان 74"],
+["اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا","رواه ابن حبان"],
+["رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ","رواه أبو داود والترمذي"]];
+const ADH=[
+["سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",100],["أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",100],
+["لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",10],
+["اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ",10],["لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",33],
+["سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ",33],["الْحَمْدُ لِلَّهِ",33],["اللَّهُ أَكْبَرُ",33],
+["بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",3],
+["أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",3],
+["رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا",3],
+["يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ",3]];
+const todayDua=()=>DUAS[dn()%DUAS.length];
+const todayAdh=()=>[0,1,2,3].map(j=>ADH[(dn()*5+j*3)%ADH.length]);
+
+/* ---------- البيانات ---------- */
+const defaults=[{id:uid(),name:"صلاة الفجر",time:"05:30",cat:"عبادة",remind:true},{id:uid(),name:"ترتيب اليوم",time:"07:00",cat:"تنظيم",remind:true},{id:uid(),name:"وقت الدراسة",time:"09:00",cat:"دراسة",remind:true},{id:uid(),name:"استراحة",time:"13:00",cat:"راحة",remind:false},{id:uid(),name:"الاستعداد للنوم",time:"21:30",cat:"راحة",remind:true}];
+let data;try{data=JSON.parse(localStorage.getItem("bidayti_pro"))}catch(e){}
+if(!data||typeof data!=="object")data={tasks:defaults,done:{},habits:[],habitLogs:{},history:{}};
+data.adhkar=data.adhkar||{};data.done=data.done||{};data.habitLogs=data.habitLogs||{};data.habits=data.habits||[];data.tasks=data.tasks||[];
+let editTask=null,editHabit=null,seconds=1500,timerId=null,alerted=new Set(),wasAllDone=false;
+const save=()=>{try{localStorage.setItem("bidayti_pro",JSON.stringify(data))}catch(e){}};
+const doneSet=()=>new Set(data.done[dayKey()]||[]),isDone=id=>doneSet().has(id);
+let tt;function toast(t){const e=$("toast");e.textContent=t;e.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("show"),2200)}
+const buzz=n=>{try{navigator.vibrate&&navigator.vibrate(n)}catch(e){}};
+function confetti(){const c=["#e58dbb","#8e5ca2","#f0c36b","#5fc79f"];for(let i=0;i<22;i++){const s=document.createElement("i");s.className="cf";s.style.cssText="left:50%;top:38%;background:"+c[i%4]+";--x:"+(Math.random()*340-170)+"px;--y:"+(Math.random()*300-140)+"px";document.body.append(s);setTimeout(()=>s.remove(),1400)}}
+
+/* ---------- المهام ---------- */
+const DN=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+const todays=()=>data.tasks.filter(t=>!t.days?.length||t.days.includes(new Date().getDay()));
+$("taskDays").innerHTML=DN.map((d,i)=>'<label class="chip"><input type="checkbox" value="'+i+'">'+d.replace("ال","")+'</label>').join("");
+function render(){
+ const tasks=[...todays()].sort((a,b)=>(a.time||"99:99").localeCompare(b.time||"99:99")),n=tasks.length,d=tasks.filter(t=>isDone(t.id)).length,p=n?Math.round(d/n*100):0;
+ $("doneNum").textContent=d;$("leftNum").textContent=n-d;$("pct").textContent=p+"%";$("ring").style.setProperty("--p",p+"%");
+ const all=n>0&&d===n;$("progressText").innerHTML=all?"رائع! أنجزتِ خطة اليوم ✨":"تقدّم اليوم<br>"+(p?"واصلي بهدوء، أنتِ تتقدمين.":"ابدئي بأول مهمة.");
+ if(all&&!wasAllDone)confetti();wasAllDone=all;
+ $("tasks").innerHTML=n?tasks.map(t=>'<div class="task'+(isDone(t.id)?" done":"")+'"><button class="check" data-a="t" data-id="'+t.id+'" aria-label="إنجاز">'+ic("check")+'</button><div class="tt"><b>'+esc(t.name)+'</b><small>'+ic("clock")+esc(t.time||"بدون وقت")+" · "+esc(t.cat)+(t.remind?" "+ic("bell"):"")+'</small></div><div class="acts"><button class="ib" data-a="e" data-id="'+t.id+'" aria-label="تعديل">'+ic("edit")+'</button><button class="ib" data-a="d" data-id="'+t.id+'" aria-label="حذف">'+ic("trash")+'</button></div></div>').join(""):'<div class="empty">أضيفي أول مهمة إلى يومك</div>';
+ const off=data.tasks.filter(t=>!todays().includes(t));
+ if(off.length)$("tasks").insertAdjacentHTML("beforeend",'<div class="muted" style="margin-top:6px">مهام أيام أخرى</div>'+off.map(t=>'<div class="task off"><div class="tt"><b>'+esc(t.name)+'</b><small>'+ic("clock")+esc(t.time||"بدون وقت")+" · "+t.days.map(d=>DN[d]).join("، ")+'</small></div><div class="acts"><button class="ib" data-a="e" data-id="'+t.id+'" aria-label="تعديل">'+ic("edit")+'</button><button class="ib" data-a="d" data-id="'+t.id+'" aria-label="حذف">'+ic("trash")+'</button></div></div>').join(""));
+ renderWeek();renderStreak();
+}
+$("tasks").onclick=e=>{const b=e.target.closest("[data-a]");if(!b)return;const id=b.dataset.id,a=b.dataset.a;
+ if(a==="t")toggle(id);else if(a==="e")openTask(data.tasks.find(x=>x.id===id));
+ else if(confirm("حذف هذه المهمة؟")){data.tasks=data.tasks.filter(q=>q.id!==id);save();render();queueNative()}};
+function toggle(id){const s=doneSet();s.has(id)?s.delete(id):s.add(id);data.done[dayKey()]=[...s];data.history[dayKey()]=[...s];save();render();buzz(20);toast(s.has(id)?"تم تسجيل الإنجاز ✨":"تم التحديث")}
+function renderWeek(){const now=new Date(),start=new Date(now);start.setDate(now.getDate()-((now.getDay()+6)%7));const names=["إث","ثلا","أرب","خمي","جمع","سبت","أحد"];
+ $("week").innerHTML=names.map((nm,i)=>{const d=new Date(start);d.setDate(start.getDate()+i);const k=d.toLocaleDateString('en-CA');return'<div class="day'+(k===dayKey()?" today":"")+'">'+nm+'<b>'+d.getDate()+'</b><em>'+(data.done[k]||[]).length+' ✓</em></div>'}).join("")}
+function renderStreak(){let n=0,d=new Date();for(let i=0;i<365;i++){if((data.done[d.toLocaleDateString('en-CA')]||[]).length)n++;else if(i)break;d.setDate(d.getDate()-1)}$("streakNum").textContent=n}
+function openTask(t){editTask=t?.id||null;$("taskModalTitle").textContent=t?"تعديل المهمة":"مهمة جديدة";$("taskName").value=t?.name||"";$("taskTime").value=t?.time||"";$("taskCat").value=t?.cat||"تنظيم";$("taskRemind").checked=t?.remind??true;document.querySelectorAll("#taskDays input").forEach(c=>c.checked=!!t?.days?.includes(+c.value));$("taskModal").classList.add("show");setTimeout(()=>$("taskName").focus(),50)}
+const closeM=id=>$(id).classList.remove("show");
+$("addTask").onclick=()=>openTask();$("cancelTask").onclick=()=>closeM("taskModal");
+$("saveTask").onclick=()=>{const name=$("taskName").value.trim();if(!name)return toast("اكتبي اسم المهمة");const t={id:editTask||uid(),name,time:$("taskTime").value,cat:$("taskCat").value,remind:$("taskRemind").checked,days:[...document.querySelectorAll("#taskDays input:checked")].map(c=>+c.value)};data.tasks=editTask?data.tasks.map(x=>x.id===editTask?t:x):[...data.tasks,t];save();closeM("taskModal");render();queueNative();toast("تم الحفظ")};
+
+/* ---------- الأذكار ---------- */
+function renderAdhkar(){
+ const T=todayAdh(),c=data.adhkar[dayKey()]||{};
+ $("adhkar").innerHTML=T.map((z,i)=>'<div class="dh" data-k="'+i+'"><p class="ar" style="margin:0">'+z[0]+'</p><div class="dhf"><span id="dc'+i+'"></span><div class="bar"><i id="db'+i+'"></i></div><span class="okic">'+ic("check")+'</span></div></div>').join("");
+ T.forEach((z,i)=>upd(i,false));
+}
+function upd(i,bump){const z=todayAdh()[i],n=Math.min((data.adhkar[dayKey()]||{})[i]||0,z[1]),card=document.querySelector('.dh[data-k="'+i+'"]');if(!card)return;
+ $("dc"+i).textContent=n+" / "+z[1];$("db"+i).style.width=(n/z[1]*100)+"%";card.classList.toggle("ok",n>=z[1]);
+ if(bump){card.classList.remove("bump");void card.offsetWidth;card.classList.add("bump")}
+ const T=todayAdh(),c=data.adhkar[dayKey()]||{};$("adhkarSum").textContent=T.filter((x,j)=>(c[j]||0)>=x[1]).length+"/"+T.length}
+$("adhkar").onclick=e=>{const card=e.target.closest(".dh");if(!card)return;const i=+card.dataset.k,z=todayAdh()[i],k=dayKey();data.adhkar[k]=data.adhkar[k]||{};const cur=data.adhkar[k][i]||0;if(cur>=z[1])return toast("أتممتِ هذا الذكر، تقبّل الله منكِ 🤍");
+ data.adhkar[k][i]=cur+1;save();upd(i,true);buzz(12);if(cur+1===z[1]){buzz([30,40,30]);toast("أتممتِ الذكر ✨")}};
+(function(){const d=todayDua();["","2"].forEach(s=>{$("duaText"+s).textContent=d[0];$("duaSrc"+s).textContent=d[1]})})();
+$("copyDua").onclick=()=>{const d=todayDua();(navigator.clipboard?navigator.clipboard.writeText(d[0]+" ("+d[1]+")"):Promise.reject()).then(()=>toast("تم النسخ"),()=>toast("تعذّر النسخ"))};
+
+document.querySelectorAll(".modalbg").forEach(m=>m.onclick=e=>{if(e.target===m)m.classList.remove("show")});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.querySelectorAll(".modalbg").forEach(m=>m.classList.remove("show"))});
+
+/* ---------- الجرس ---------- */
+let audioCtx=null,alarmLoop=null;
+function ringStart(){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;audioCtx=audioCtx||new C();if(audioCtx.state==="suspended")audioCtx.resume();if(alarmLoop)return;
+ alarmLoop=setInterval(()=>{try{const o=audioCtx.createOscillator(),g=audioCtx.createGain(),t=audioCtx.currentTime;o.type="sine";o.frequency.value=760;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.12,t+.03);g.gain.exponentialRampToValueAtTime(.0001,t+.42);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(t+.45)}catch(e){}},750)}catch(e){}}
+function ringStop(){if(alarmLoop){clearInterval(alarmLoop);alarmLoop=null}$("alarm").classList.remove("show")}
+function showRing(title,body){$("alarmText").textContent=title;$("alarm").classList.add("show");ringStart();buzz([200,100,200]);try{if("Notification"in window&&Notification.permission==="granted")new Notification("بدايتي",{body:body||title})}catch(e){}}
+$("stopAlarm").onclick=ringStop;
+
+/* ---------- مواقيت الصلاة (عنابة) ---------- */
+let P={},pDate="";
+const CITIES=[["Annaba","عنابة"],["Algiers","الجزائر العاصمة"],["Oran","وهران"],["Constantine","قسنطينة"],["Setif","سطيف"],["Batna","باتنة"],["Blida","البليدة"],["Tlemcen","تلمسان"],["Bejaia","بجاية"],["Biskra","بسكرة"],["Ouargla","ورقلة"],["Ghardaia","غرداية"],["Tizi Ouzou","تيزي وزو"],["Skikda","سكيكدة"],["Jijel","جيجل"],["Mostaganem","مستغانم"],["Guelma","قالمة"],["Souk Ahras","سوق أهراس"],["El Tarf","الطارف"],["Tebessa","تبسة"]];
+let city="Annaba";try{city=localStorage.getItem("bidayti_city")||"Annaba"}catch(e){}
+const cityAr=()=>(CITIES.find(c=>c[0]===city)||CITIES[0])[1];
+const PN={Fajr:["الفجر","moon"],Sunrise:["الشروق","sun"],Dhuhr:["الظهر","sun"],Asr:["العصر","sun"],Maghrib:["المغرب","moon"],Isha:["العشاء","moon"]};
+const dateStr=()=>{const n=new Date();return pad(n.getDate())+"-"+pad(n.getMonth()+1)+"-"+n.getFullYear()};
+async function loadPrayer(){
+ const date=dateStr();$("prayerDate").textContent=cityAr()+" · "+new Date().toLocaleDateString("ar-DZ",{weekday:"long",day:"numeric",month:"long"});
+ let cache=null;try{cache=JSON.parse(localStorage.getItem("bidayti_pt"))}catch(e){}
+ if(cache&&cache.d===date&&cache.c===city){P=cache.t;pDate=date;renderPrayer();return}
+ if(!Object.keys(P).length)$("prayerTimes").innerHTML='<div class="empty">جاري جلب المواقيت…</div>';
+ let j=null;
+ for(const m of[19,3]){try{const r=await fetch("https://api.aladhan.com/v1/timingsByCity/"+date+"?city="+encodeURIComponent(city)+"&country=Algeria&method="+m);const x=await r.json();if(x.code===200){j=x;break}}catch(e){}}
+ if(j){P={};Object.keys(PN).forEach(k=>P[k]=String(j.data.timings[k]||"").slice(0,5));pDate=date;try{localStorage.setItem("bidayti_pt",JSON.stringify({d:date,c:city,t:P}))}catch(e){}}
+ else if(cache&&cache.c===city){P=cache.t;pDate=date;toast("لا يوجد اتصال، تُعرض آخر مواقيت محفوظة")}
+ else{$("prayerTimes").innerHTML='<div class="empty">تعذّر جلب المواقيت. تحققي من الإنترنت ثم اضغطي تحديث.</div>';return}
+ renderPrayer();
+}
+function renderPrayer(){
+ const keys=Object.keys(PN).filter(k=>P[k]);if(!keys.length)return;const now=new Date(),hm=pad(now.getHours())+":"+pad(now.getMinutes());
+ let nk=keys.find(k=>k!=="Sunrise"&&P[k]>hm),tomorrow=false;if(!nk){nk="Fajr";tomorrow=true}
+ $("prayerTimes").innerHTML=keys.map(k=>'<div class="pr'+(k===nk&&!tomorrow?" next":"")+((P[k]<=hm)?" past":"")+'"><span class="pn">'+ic(PN[k][1])+PN[k][0]+'</span><span class="pt">'+P[nk===k&&0?k:k]+'</span><small>'+(k===nk&&!tomorrow?"القادمة":"")+'</small></div>').join("");
+ const[h,m]=P[nk].split(":"),t=new Date();t.setHours(+h,+m,0,0);if(t<=now)t.setDate(t.getDate()+1);const df=Math.round((t-now)/6e4);
+ const nb=$("nextP");nb.style.display="block";nb.innerHTML=ic("bell")+" "+(tomorrow?"فجر الغد":"صلاة "+PN[nk][0])+" بعد "+(df>=60?Math.floor(df/60)+" ساعة و ":"")+(df%60)+" دقيقة";
+}
+$("refreshPrayer").onclick=()=>{try{localStorage.removeItem("bidayti_pt")}catch(e){}P={};loadPrayer()};
+function check(){
+ const hm=pad(new Date().getHours())+":"+pad(new Date().getMinutes()),today=dayKey();
+ if($("taskBell").checked)for(const t of todays()){const key=today+":t:"+t.id;if(t.remind&&t.time===hm&&!isDone(t.id)&&!alerted.has(key)){alerted.add(key);showRing("حان وقت: "+t.name,"موعد المهمة "+t.time)}}
+ if($("prayerBell").checked&&pDate)for(const k of Object.keys(PN)){if(k==="Sunrise")continue;const key=today+":p:"+k;if(P[k]===hm&&!alerted.has(key)){alerted.add(key);showRing("حان وقت صلاة "+PN[k][0],"مواقيت الصلاة في "+cityAr())}}
+ const am=(t,m)=>{const[h,mi]=t.split(":").map(Number),x=h*60+mi+m;return pad(Math.floor(x/60)%24)+":"+pad(x%60)};
+ if($("adhBell").checked&&pDate)for(const[k,m,nm]of[["Fajr",30,"الصباح"],["Asr",15,"المساء"]]){const key=today+":a:"+k;if(P[k]&&am(P[k],m)===hm&&!alerted.has(key)){alerted.add(key);showRing("حان وقت أذكار "+nm,"افتحي تبويب الأذكار")}}
+ renderPrayer();
+ if(pDate&&pDate!==dateStr()){loadPrayer();renderAdhkar();renderQ();render()}
+}
+
+/* ---------- المؤقت ---------- */
+function timerUpdate(){$("timer").textContent=pad(Math.floor(seconds/60))+":"+pad(seconds%60)}
+function stopTimer(){clearInterval(timerId);timerId=null}
+$("start").onclick=()=>{if(timerId)return;timerId=setInterval(()=>{seconds--;timerUpdate();if(seconds<=0){stopTimer();seconds=+$("minutes").value*60;timerUpdate();showRing("انتهت جلسة التركيز","خذي استراحة قصيرة 🌸")}},1000)};
+$("pause").onclick=()=>{stopTimer();toast("تم الإيقاف المؤقت")};
+$("reset").onclick=$("minutes").onchange=()=>{stopTimer();seconds=+$("minutes").value*60;timerUpdate()};
+
+function renderQ(){const q=data.quran,n=q.log[dayKey()]||0;$("qNum").textContent=n+" / "+q.goal;$("qBar").style.width=Math.min(100,n/q.goal*100)+"%";$("qGoal").value=q.goal}
+data.quran=data.quran||{goal:5,log:{}};
+$("qPlus").onclick=()=>{const q=data.quran,k=dayKey();q.log[k]=(q.log[k]||0)+1;save();renderQ();buzz(12);if(q.log[k]===q.goal){toast("أتممتِ وِردك اليوم ✨");confetti()}};
+$("qMinus").onclick=()=>{const q=data.quran,k=dayKey();q.log[k]=Math.max(0,(q.log[k]||0)-1);save();renderQ()};
+$("qGoal").onchange=()=>{data.quran.goal=+$("qGoal").value;save();renderQ()};
+$("citySel").innerHTML=CITIES.map(c=>'<option value="'+c[0]+'">'+c[1]+'</option>').join("");$("citySel").value=city;
+$("citySel").onchange=()=>{city=$("citySel").value;try{localStorage.setItem("bidayti_city",city);localStorage.removeItem("bidayti_pt")}catch(e){}P={};loadPrayer();queueNative()};
+$("import").onclick=()=>$("file").click();
+$("file").onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text());if(!Array.isArray(d.tasks))throw 0;if(!confirm("سيتم استبدال بياناتك الحالية بالنسخة المختارة. متابعة؟"))return;localStorage.setItem("bidayti_pro",JSON.stringify(d));location.reload()}catch(x){toast("ملف غير صالح")}};
+/* ---------- إشعارات أندرويد الحقيقية (Capacitor) ---------- */
+const LN=window.Capacitor?.Plugins?.LocalNotifications;let nt;
+const queueNative=()=>{if(LN){clearTimeout(nt);nt=setTimeout(schedNative,1500)}};
+async function schedNative(){
+ try{
+  let pm=await LN.checkPermissions();if(pm.display!=="granted")pm=await LN.requestPermissions();if(pm.display!=="granted")return;
+  await LN.createChannel({id:"bidayti",name:"بدايتي",importance:5,vibration:true,visibility:1});
+  const pend=await LN.getPending();if(pend.notifications.length)await LN.cancel({notifications:pend.notifications});
+  const list=[],now=new Date(),t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());let id=1;
+  const add=(title,body,at,extra)=>{if(!extra&&at<=now)return;list.push({id:id++,title,body,channelId:"bidayti",schedule:extra||{at,allowWhileIdle:true}})};
+  if($("taskBell").checked)for(const t of data.tasks)if(t.remind&&t.time){const[h,mi]=t.time.split(":").map(Number);for(const w of(t.days?.length?t.days:[0,1,2,3,4,5,6]))add("بدايتي","حان وقت: "+t.name,null,{on:{weekday:w+1,hour:h,minute:mi},allowWhileIdle:true})}
+  if($("prayerBell").checked||$("adhBell").checked){
+   const cal=async(y,m)=>{for(const mt of[19,3]){try{const r=await fetch("https://api.aladhan.com/v1/calendarByCity/"+y+"/"+m+"?city="+encodeURIComponent(city)+"&country=Algeria&method="+mt);const x=await r.json();if(x.code===200)return x.data}catch(e){}}return[]};
+   const nx=new Date(now.getFullYear(),now.getMonth()+1,1),days=[...await cal(now.getFullYear(),now.getMonth()+1),...await cal(nx.getFullYear(),nx.getMonth()+1)];
+   for(const d of days){const[dd,mm,yy]=d.date.gregorian.date.split("-").map(Number),base=new Date(yy,mm-1,dd);if(base<t0||base-now>10*864e5)continue;
+    const at=k=>{const[h,mi]=d.timings[k].slice(0,5).split(":").map(Number);return new Date(yy,mm-1,dd,h,mi)};
+    if($("prayerBell").checked)for(const k of["Fajr","Dhuhr","Asr","Maghrib","Isha"])add("حان وقت صلاة "+PN[k][0],"مواقيت الصلاة في "+cityAr(),at(k));
+    if($("adhBell").checked){add("أذكار الصباح","افتحي تبويب الأذكار",new Date(at("Fajr").getTime()+18e5));add("أذكار المساء","افتحي تبويب الأذكار",new Date(at("Asr").getTime()+9e5))}}}
+  if(list.length)await LN.schedule({notifications:list});
+ }catch(e){console.log("native notif",e)}
+}
+$("prayerBell").onchange=$("taskBell").onchange=$("adhBell").onchange=queueNative;
+/* ---------- المزيد ---------- */
+$("notifications").onclick=async()=>{if(!("Notification"in window))return toast("المتصفح لا يدعم الإشعارات");const p=await Notification.requestPermission();toast(p==="granted"?"تم تفعيل الإشعارات":"لم يتم منح الإذن")};
+$("export").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));a.download="bidayti-backup.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500)};
+$("clear").onclick=()=>{if(confirm("سيتم حذف كل المهام والعادات من هذا الجهاز. هل أنتِ متأكدة؟")){localStorage.removeItem("bidayti_pro");localStorage.removeItem("bidayti_pt");location.reload()}};
+document.querySelectorAll(".navbtn").forEach(b=>b.onclick=()=>{document.querySelectorAll(".navbtn").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id==="page-"+b.dataset.page));scrollTo({top:0,behavior:"smooth"})});
+
+const now=new Date(),hr=now.getHours();
+$("today").textContent=now.toLocaleDateString("ar-DZ",{weekday:"short",day:"numeric",month:"short"});
+$("greeting").textContent=hr<5?"مساء الخير 🌙":hr<12?"صباح الخير 🌷":hr<18?"نهارك جميل 🌷":"مساء الخير 🌙";
+const quotes=["ابدئي بالقليل، فالثبات أهم من الكمال.","لا تلومي نفسك على التعثر؛ تعلّمي وابدئي من جديد.","الراحة جزء أساسي من يوم متوازن.","خطوة صغيرة اليوم تصنع فرقاً مع الوقت."];
+$("quote").textContent=quotes[dn()%quotes.length];
+if("serviceWorker"in navigator&&location.protocol!=="file:"&&!window.Capacitor)navigator.serviceWorker.register("./sw.js").catch(()=>{});
+render();renderAdhkar();renderQ();timerUpdate();loadPrayer();queueNative();check();setInterval(check,15000);
+</script></body></html>
